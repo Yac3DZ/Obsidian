@@ -70,7 +70,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 ### Hinges
 - [ ] Plan Hinges structure
 - [ ] Add Hinges types
-- [ ] plane how to cut out holes for the hinges and the latch plats on the frame 
+- [ ] plane how to cut out holes for the hinges and the latch plats on the frame: ==Use Boolean==
 
 ### Material
 - [ ] Add material grain
