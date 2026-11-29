@@ -39,7 +39,7 @@
 User Recomendation: ==Make sure the wall is clear from edges to make the boolean work correctly==
 - [ ] Add option to flip the door when placing it
 - [ ] Remove unnessecary options
-- [ ] implement the fourth option "round top"
+- [x] implement the fourth option "round top"
 - [ ] can we fix snaping issues when boolean is using the cutout door collection
 
 
@@ -62,7 +62,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
       1. Profile Frame
       2. Classic 1 on 2
       3. Simple 1 between 2
-- [ ] Add Frame Topes:
+- [x] Add Frame Topes:
 ![[Screenshot-2026-11-28-010742.png|425]]
 - [ ] plane how to cut out holes for the hinges and the latch plats on the frame 
 
