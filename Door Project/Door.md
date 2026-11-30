@@ -66,8 +66,9 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] Add Frame Topes:
 ![[Screenshot-2026-11-28-010742.png|425]]
 - [ ] plane how to cut out holes for the hinges and the latch plats on the frame
-- [ ] add the fram group input the th
+- [ ] add the fram group input to the main group node
 - [ ] integrat the now door frame geo node to the main door geo node
+- [ ] add gap option between the door and frame 
 
 ### Hinges
 - [ ] Plan Hinges structure
@@ -79,7 +80,12 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 
 
 ### Session Part 1
-- [ ] limit round corner radius to the width of the door
+- [x] limit round corner radius to the width of the door
 - [ ] fix snaping issue
-- [ ] use math instead of inset for door frame shape
-- [ ] add 3 frame types
+- [x] use math instead of inset for door frame shape
+- [x] add 3 frame types
+
+### Session 2
+- [ ] add uv to the frame if it's not heavy
+- [ ] add grain direction for frame 
+- [ ] replace the old frame with our new frame and add all the necessary 
