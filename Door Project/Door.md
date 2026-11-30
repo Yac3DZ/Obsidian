@@ -66,7 +66,8 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] Add Frame Topes:
 ![[Screenshot-2026-11-28-010742.png|425]]
 - [ ] plane how to cut out holes for the hinges and the latch plats on the frame
-- [ ] 
+- [ ] add the fram group input the th
+- [ ] integrat the now door frame geo node to the main door geo node
 
 ### Hinges
 - [ ] Plan Hinges structure
