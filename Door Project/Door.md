@@ -88,4 +88,5 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 ### Session 2
 - [ ] add uv to the frame if it's not heavy
 - [ ] add grain direction for frame 
-- [ ] replace the old frame with our new frame and add all the necessary 
+- [ ] replace the old frame with our new frame and add all the necessary group inputs 
+- [ ] generat obj cuts with or new outlines for top door shape
