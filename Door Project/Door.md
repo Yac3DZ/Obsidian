@@ -85,6 +85,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] use math instead of inset for door frame shape
 - [x] add 3 frame types
 
+
 ### Session 2
 - [ ] add uv to the frame if it's not heavy
 - [ ] add grain direction for frame 
