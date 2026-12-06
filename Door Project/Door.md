@@ -88,6 +88,8 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 
 
 ### Session 2
+- [ ] Build a robust curve to profile node group to use for every case
+- [ ] 
 - [ ] add uv to the frame if it's not heavy
 - [ ] add grain direction for frame 
 - [ ] replace the old frame with our new frame and add all the necessary group inputs 
