@@ -42,6 +42,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] implement the fourth option "round top"
 - [ ] can we fix snaping issues when boolean is using the cutout door collection
 - [ ] Add auto bake or manual bake  to the addon
+- [ ] fix performance if possible
 
 
 ### Door Handle
