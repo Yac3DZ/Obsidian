@@ -26,3 +26,4 @@
 - [ ]  I can't edit image on phone 
 - [ ] add option to compare conflicting files and choose the one to keep and or delete
 - [ ] enable  **==Auto Correction==**
+- [ ] add option to open file location
