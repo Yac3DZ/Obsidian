@@ -27,4 +27,4 @@
 - [ ] add option to compare conflicting files and choose the one to keep and or delete
 - [ ] enable  **==Auto Correction==**
 - [ ] add option to open file location
-- [ ] add ability to copy past images
+- [ ] add ability ==to copy/ past== images
