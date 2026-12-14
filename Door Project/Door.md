@@ -99,4 +99,6 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 ### Session 3
 - [ ] Add Grain direction
 - [ ] Add Grain direction to specific part of the Profile (give some edges a specific attribute)
+- [ ] Add option to make the bottom edge of the rail follow th top edge 
+- [ ] 
 
