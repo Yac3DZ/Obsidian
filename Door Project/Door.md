@@ -82,15 +82,21 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 
 ### Session Part 1
 - [x] limit round corner radius to the width of the door
-- [ ] fix snaping issue
+- [x] fix snaping issue
 - [x] use math instead of inset for door frame shape
 - [x] add 3 frame types
 
 
 ### Session 2
-- [ ] Build a robust curve to profile node group to use for every case
+- [x] Build a robust curve to profile node group to use for every case
 - [ ] add uv to the frame if it's not heavy
 - [ ] add grain direction for frame 
 - [ ] replace the old frame with our new frame and add all the necessary group inputs 
 - [ ] generat obj cuts with or new outlines for top door shape
 - [ ] Plan menus that opens up or closes Advanced/ Custom options so the panels can stay clean
+
+
+### Session 3
+- [ ] Add Grain direction
+- [ ] Add Grain direction to specific part of the Profile (give some edges a specific attribute)
+
