@@ -102,7 +102,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] Add option to make the bottom edge of the rail follow th top edge 
 - [x] Add my personal Profile design and repolace the AI generated ones
 - [ ] the segemet should  be divided by the two round corners, if 32 it should be 16 - 16
-- [ ] grain to frame
+- [x] grain to frame
 - [ ] remove seam type Gap
 - [ ] groove should not add segments to the profiles, profiles should happen before the groove
 - [ ] add Shutter as a third fill option for inside panel
