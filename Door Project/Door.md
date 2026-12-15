@@ -104,4 +104,4 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] the segemet should  be divided by the two round corners, if 32 it should be 16 - 16
 - [ ] grain to frame
 - [ ] remove seam type Gap
-- [ ] 
+- [ ] groove should not add segments to the profiles, profiles should happen before the groove
