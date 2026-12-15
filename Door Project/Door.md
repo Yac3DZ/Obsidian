@@ -110,4 +110,4 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] add Inner panels placks vertical and horizontal and diagonal, and also Barn style
 - [x] add option to change door opening direction (left right front back)
 - [ ] add new frame profiles
-- [ ] 
+- [ ] by default make the curve maintain it's shape, then give an two options  
