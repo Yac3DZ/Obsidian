@@ -107,4 +107,5 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] groove should not add segments to the profiles, profiles should happen before the groove
 - [ ] add Shutter as a third fill option for inside panel
 - [ ] add metal mesh opotion with glass inside panel
-- [ ] add Inner panels 
+- [ ] add Inner panels placks vertical and horizontal and diagonal, and also Barn style
+- [ ] add option to change door opening direction (left right front back)
