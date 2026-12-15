@@ -101,4 +101,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] Add Grain direction to specific part of the Profile (give some edges a specific attribute)
 - [ ] Add option to make the bottom edge of the rail follow th top edge 
 - [x] Add my personal Profile design and repolace the AI generated ones
-
+- [ ] the segemet should  be divided by the two round corners, if 32 it should be 16 - 16
+- [ ] grain to frame
+- [ ] remove seam type Gap
+- [ ] 
