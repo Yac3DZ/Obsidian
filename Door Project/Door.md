@@ -105,3 +105,6 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] grain to frame
 - [ ] remove seam type Gap
 - [ ] groove should not add segments to the profiles, profiles should happen before the groove
+- [ ] add Shutter as a third fill option for inside panel
+- [ ] add metal mesh opotion with glass inside panel
+- [ ] add Inner panels 
