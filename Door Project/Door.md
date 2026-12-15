@@ -109,3 +109,5 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] add metal mesh opotion with glass inside panel
 - [ ] add Inner panels placks vertical and horizontal and diagonal, and also Barn style
 - [ ] add option to change door opening direction (left right front back)
+- [ ] add new frame profiles 
+- [ ] 
