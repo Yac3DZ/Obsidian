@@ -5,29 +5,29 @@
 
 
 # todo
-- [ ] create the logic for the simple grid system
+- [x] create the logic for the simple grid system
 - [x] add option to switch between horizontal and vertical
-- [ ] Add option for mid Curve / Arch
-- [ ] Add option for bottom Curve / Arch
-- [ ] implement some presets.
+- [x] Add option for mid Curve / Arch
+- [x] Add option for bottom Curve / Arch
+- [x] implement some presets.
 - [x] Find a way to make the space between vertices is dependent on sin wave
-- [ ] add advanced option for arch/curve controls, like making it for each column or combined.
+- [x] add advanced option for arch/curve controls, like making it for each column or combined.
 - [ ] fix the mid mulls gap issue when having one column
-- [ ] fix wood material in the inside.
+- [x] fix wood material in the inside.
 - [x] find a way to rotate the door without breaking the material texture object coordinates.
-- [ ] Improve UI for top bottom mid arch/ curve
-- [ ] Add more options for round panel type
-- [ ] Fix round panel radius option, when having left and right options to full radius.
+- [x] Improve UI for top bottom mid arch/ curve
+- [x] Add more options for round panel type
+- [x] Fix round panel radius option, when having left and right options to full radius.
 - [x]  add option for round top and arched top door and frame using boolean
 
 - [x] make a node setup that unifies the profile dimensions - using Bounding box
 - [x] fix shading of the profile
 - [x] find a way to set grain direction for the profile
 
-- [ ] Add  **Offset Mid Rail** option
-- [ ] Add **Offset Mid Mull** option
+- [x] Add  **Offset Mid Rail** option
+- [x] Add **Offset Mid Mull** option
 
-- [ ]Add **Bake** option to speed animation
+- [x]Add **Bake** option to speed animation
 - [x] Fix Groove Bug on the edges (depends on width)
 
 
@@ -91,7 +91,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] Build a robust curve to profile node group to use for every case
 - [ ] add uv to the frame if it's not heavy
 - [ ] add grain direction for frame 
-- [ ] replace the old frame with our new frame and add all the necessary group inputs 
+- [x] replace the old frame with our new frame and add all the necessary group inputs 
 - [ ] generat obj cuts with or new outlines for top door shape
 - [ ] Plan menus that opens up or closes Advanced/ Custom options so the panels can stay clean
 
