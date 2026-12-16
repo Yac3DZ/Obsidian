@@ -12,7 +12,7 @@
 - [x] implement some presets.
 - [x] Find a way to make the space between vertices is dependent on sin wave
 - [x] add advanced option for arch/curve controls, like making it for each column or combined.
-- [ ] fix the mid mulls gap issue when having one column
+- [x] fix the mid mulls gap issue when having one column
 - [x] fix wood material in the inside.
 - [x] find a way to rotate the door without breaking the material texture object coordinates.
 - [x] Improve UI for top bottom mid arch/ curve
@@ -37,10 +37,10 @@
 - [x] when deleteing a door, its boolean cutout should be deleted as well
 - [x] use Float Boolean Solver, and extend the bottom cutout to avoid z fighting error in boolean
 User Recomendation: ==Make sure the wall is clear from edges to make the boolean work correctly==
-- [ ] Add option to flip the door when placing it
-- [ ] Remove unnessecary options
+- [x] Add option to flip the door when placing it
+- [x] Remove unnessecary options
 - [x] implement the fourth option "round top"
-- [ ] can we fix snaping issues when boolean is using the cutout door collection
+- [x] can we fix snaping issues when boolean is using the cutout door collection
 - [ ] Add auto bake or manual bake  to the addon
 - [ ] fix performance if possible
 
