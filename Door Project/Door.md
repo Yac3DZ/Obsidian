@@ -60,7 +60,7 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [x] add round frame (not just arch frame)
 - [x] Add a functional Base Frame
 - [x] Add outer frame cover with profile design options
-- [ ] Add frame Design:
+- [x] Add frame Design:
       1. Profile Frame
       2. Classic 1 on 2
       3. Simple 1 between 2
@@ -78,7 +78,8 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 
 ### Material
 - [ ] Add material grain
-
+- [ ] add at least 5-10 wood material options
+- [ ] add at least 10 Glass material/ textures/ design options
 
 ### Session Part 1
 - [x] limit round corner radius to the width of the door
