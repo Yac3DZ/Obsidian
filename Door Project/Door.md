@@ -114,4 +114,4 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] add glass dividers
 - [ ] Add more presets Layout
 - [ ] Design icons for assets and addon
-- [ ] 
+- [ ] fix profile where we have seams
