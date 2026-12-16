@@ -112,3 +112,4 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] add new frame profiles
 - [ ] by default make the curve maintain it's shape, then give an two options 
 - [ ] add glass dividers
+- [ ] Add more presets Layout
