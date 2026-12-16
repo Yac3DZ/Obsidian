@@ -116,3 +116,4 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] Design icons for assets and addon
 - [ ] the curve profile should not chane shape when scaling
 - [ ] Render / Design the thumbnails 
+- [ ] make assets for frame profile
