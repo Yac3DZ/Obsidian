@@ -115,3 +115,5 @@ User Recomendation: ==Make sure the wall is clear from edges to make the boolean
 - [ ] Add more presets Layout
 - [ ] Design icons for assets and addon
 - [ ] fix profile where we have seams
+- [ ] Some parts of the frame have wrong grain direction
+- [ ] 
