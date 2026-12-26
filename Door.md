@@ -37,12 +37,16 @@ The release steps (tests, licences, package, shop page) are in docs/RELEASE.md.
 - [ ] add a new shape type for the rails dividers  or it could bit part of round, check image below 
 ![[Screenshot-2026-12-26-165502.png]]
 ![[Screenshot-2026-12-26-165605.png|253]]
+![[Screenshot-2026-12-26-165658.png|242]]
 
 
 ## Fix bugs
 - [ ] fix latch material screw material and Key cylinder material when having materials that detects edges (should be separate them) 
-![[Pasted image 20261226145838.png|60]]
+![[Screenshot-2026-12-26-145850.png|517]]
+
 - [ ] the  groove shouldn't change the panel or grain direction  from these reference images, is that more accurate? ![[Pasted image 20261226150328.png]]![[Pasted image 20261226150154.png]]
+![[Screenshot-2026-12-26-165833.png|140]]
+
 - [ ] Materials sometimes don't show up when I Assign them it defaults to a white stardard material I guess, I have to added to the obj itself (in material property for some reason, otherwise the mat) 
 - [ ] I think bake door and Animation should be next to each other what do you think
 
