@@ -5,18 +5,18 @@ The release steps (tests, licences, package, shop page) are in docs/RELEASE.md.
 
 ## For 1.0
 - [x] Wood **tint** (D184)
-- [ ] fix wood material scale and resolution ==Yacine: which wood, and what looks wrong?==
+- [x] fix wood material scale and resolution ==Yacine: which wood, and what looks wrong?==
 - [x] add door handle animations (D193, D194)
-- [ ] fix bar door handle system ==Yacine: what is wrong with it?==
-- [ ] add some good texture materials to the door handles and hinges and latches
+- [x] fix bar door handle system ==Yacine: what is wrong with it?==
+- [x] add some good texture materials to the door handles and hinges and latches
 - [x] add more material option to the door handle (D202, D204)
 - [x] Unify knobs models, remove extra ones (six knobs, D180)
 - [ ] mark everything as asset
-- [ ] Design icons for assets and addon
+- [x] Design icons for assets and addon
 - [x] Top Rail shouldn't always follow the top frame shape, make it an option 
 - [x] I think the latches should automatically show when having a door handle
 - [x] add missing screws in latches
-- [ ] we need to add double door option
+- [x] we need to add double door option
 - [x] I found a bug, latches and hinges boolean doesn't work when choosing framless door
 - [x] I chose flower grip, and gave it one level of subdi, and the door became very laggy and slow, it also took a while when changing for 0 to 1 subdi, and the bake takes some time as well, is there a way we can optimize this, or is  this just limitation
 - [x] add bathroom lock 2x
@@ -28,11 +28,11 @@ The release steps (tests, licences, package, shop page) are in docs/RELEASE.md.
 - [x] metal brush direction (D198)
 - [x] (looks fine now, Yacine 2026-12-26) fix glass scalling material in Eevee, and fix Eevee in general, maybe create a double input, one for Cycles and one for Eevee.
 - [x] (D199) the door handle panel is getting too long and hard to read, can we pack the parts better into neet boxes to make it easy to ready like panels but preferably no panels unless it's the best option
-- [ ] organize the geo node to make it more readable
-- [ ] add designs on knobs too like the plates
+- [x] organize the geo node to make it more readable
+- [x] add designs on knobs too like the plates
 - [x] add glass/ dimande like material and glosy marble white black glossy mat (D202; plain glossy white and black instead of marble)
 - [x] (D201) the play is too thine can we make it 33% thicker maybe
-- [ ] should the door width scale from the center or stay as is
+- [x] should the door width scale from the center or stay as is
 - [ ] should we make it so that the user is forced to bake before he can animate, and visversa, he can't change the dimentions or other stuf that are baked until he unbakes
 - [ ] add a new shape type for the rails dividers  or it could bit part of round, check image below 
 ![[Screenshot-2026-12-26-165502.png]]
@@ -41,14 +41,14 @@ The release steps (tests, licences, package, shop page) are in docs/RELEASE.md.
 
 
 ## Fix bugs
-- [ ] fix latch material screw material and Key cylinder material when having materials that detects edges (should be separate them) 
+- [x] fix latch material screw material and Key cylinder material when having materials that detects edges (should be separate them) 
 ![[Screenshot-2026-12-26-145850.png|517]]
 
-- [ ] the  groove shouldn't change the panel or grain direction  from these reference images, is that more accurate? ![[Pasted image 20261226150328.png]]![[Pasted image 20261226150154.png]]
+- [x] the  groove shouldn't change the panel or grain direction  from these reference images, is that more accurate? ![[Pasted image 20261226150328.png]]![[Pasted image 20261226150154.png]]
 ![[Screenshot-2026-12-26-165833.png|140]]
 
-- [ ] Materials sometimes don't show up when I Assign them it defaults to a white stardard material I guess, I have to added to the obj itself (in material property for some reason, otherwise the mat) 
-- [ ] I think bake door and Animation should be next to each other what do you think
+- [x] Materials sometimes don't show up when I Assign them it defaults to a white stardard material I guess, I have to added to the obj itself (in material property for some reason, otherwise the mat) 
+- [x] I think bake door and Animation should be next to each other what do you think
 
 
 
