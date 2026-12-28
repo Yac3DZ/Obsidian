@@ -35,7 +35,7 @@ The release steps (tests, licences, package, shop page) are in docs/RELEASE.md.
 - [x] should the door width scale from the center or stay as is
 - [ ] should we make it so that the user is forced to bake before he can animate, and visversa, he can't change the dimentions or other stuf that are baked until he unbakes
 - [ ] add a new shape type for the rails dividers  or it could bit part of round, check image below 
-![[Screenshot-2026-12-26-165502.png|189]]
+![[Screenshot-2026-12-26-165502.png|377]]
 ![[Screenshot-2026-12-26-165605.png|605]]
 ![[Screenshot-2026-12-26-165658.png|404]]
 
